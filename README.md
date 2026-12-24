@@ -20,7 +20,6 @@ about = {
             "LURA Undergraduate Fall/Winter Scholarship",
         ],
         "edu": "York University Computer Science",
-        "gpa": "3.9 / 4.0",
         "class_of": 2028,
     },
     "work": {
